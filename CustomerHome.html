@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Home - Airline Management System</title>
+    <link rel="stylesheet" href="./CSS/CustomerHome.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Air India</div>
+            <div class="nav-links">
+                <a href="./Customer/MyProfile.html">My Profile</a>
+                <a href="./Customer/MyTrips.html">My Trips</a>
+            </div>
+            <div class="welcome">
+                Welcome <span id="customerName"></span>
+                <button onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="search-container">
+        <h2>Search Flights</h2>
+        <form id="flightSearchForm">
+            <label for="origin">Origin:</label>
+            <input type="text" id="origin" required>
+
+            <label for="destination">Destination:</label>
+            <input type="text" id="destination" required>
+
+            <label for="travelDate">Travel Date:</label>
+            <input type="date" id="travelDate" required>
+
+            <button type="button" id="searchButton">Search</button>
+        </form>
+
+        <table id="flightsTable" style="display: none;">
+            <thead>
+                <tr>
+                    <th>Flight ID</th>
+                    <th>No. of Seats</th>
+                    <th>Seat Category</th>
+                    <th>Travel Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div id="successMessage" class="success-message"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Airline Management System. All rights reserved.</p>
+    </footer>
+
+    <script src="./JS/CustomerHome.js"></script>
+</body>
+</html>

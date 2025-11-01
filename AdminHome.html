@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Airline Management System</title>
+    <link rel="stylesheet" href="./CSS/AdminHome.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="logo">Air India</div>
+        <div class="nav-links">
+            <a href="./AdminHome.html">Home</a>
+            <a href="#">My Profile</a>
+            <span id="welcomeMessage"></span>
+            <button class="logout-button" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <div class="content">
+        <h1 class="welcome-text">Welcome to the Airline Management System</h1>
+        <div class="options-container">
+            <div class="option">
+                <button class="large-button" onclick="location.href='./Admin/addCarrier.html'">Add Carrier</button>
+            </div>
+            <div class="option">
+                <button class="large-button" onclick="location.href='./Admin/editCarrier.html'">Edit Carrier</button>
+            </div>
+            <div class="option">
+                <button class="large-button" onclick="location.href='./Admin/addFlight.html'">Add Flight</button>
+            </div>
+            <div class="option">
+                <button class="large-button" onclick="location.href='./Admin/editFlight.html'">Edit Flight</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Airline Management System. All rights reserved.</p>
+        <p>Contact us: support@airlinemanagement.com | +1 234 567 8900</p>
+    </footer>
+
+    <script>
+        const adminName = localStorage.getItem('adminName');
+        if (!adminName) {
+            location.href = 'login.html';
+        } else {
+            document.getElementById('welcomeMessage').innerText = `Welcome, ${adminName}!`;
+        }
+
+        function logout() {
+            localStorage.removeItem('adminName');
+            location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>

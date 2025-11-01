@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./CSS/Register.css">
+</head>
+
+<body>
+    <div class="register-container">
+        <h2>Sign Up</h2>
+
+        <!-- Toggle Button -->
+        <div class="toggle-container">
+            <button id="adminButton" class="toggle-button active" onclick="toggleUserType('admin')">Admin</button>
+            <button id="customerButton" class="toggle-button" onclick="toggleUserType('customer')">Customer</button>
+        </div>
+
+        <!-- Input Fields -->
+        <div class="input-group">
+            <input type="text" id="fullName" placeholder="Full Name" required>
+            <span class="error-message" id="fullNameError"></span>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="username" placeholder="Username" required>
+            <span class="error-message" id="usernameError"></span>
+        </div>
+
+        <div class="input-group">
+            <input type="password" id="password" placeholder="Password" required>
+            <span class="error-message" id="passwordError"></span>
+        </div>
+
+        <div class="input-group">
+            <input type="email" id="email" placeholder="Email" required>
+            <span class="error-message" id="emailError"></span>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="phone" placeholder="Phone Number" required>
+            <span class="error-message" id="phoneError"></span>
+        </div>
+
+        <div class="input-group">
+            <input type="date" id="dob" placeholder="Date of Birth" required>
+            <span class="error-message" id="dobError"></span>
+        </div>
+
+        <button class="register-button" onclick="signUp()">Register</button>
+        <p class="login-link">Already registered? <a href="Login.html">Login</a></p>
+    </div>
+
+    <script src="./JS/Register.js"></script>
+</body>
+
+</html>
